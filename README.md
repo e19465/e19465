@@ -30,10 +30,24 @@
   <h3>About Me</h3>
 </div>
 
-- 🔭 Currently building **Single-SPA** micro-frontends, **AWS** microservices, **Terraform** infrastructure, and automated **GitLab CI/CD** workflows.
+- 🔭 Currently working as a **Full Stack Software Engineer** at **GTN Tech**, building **Single-SPA** micro-frontends, **AWS** microservices, **Terraform** infrastructure, and automated **GitLab CI/CD** workflows.
 - 💻 Shipping full-stack web and cross-platform mobile apps with **Next.js**, **React**, **Angular**, **Django**, **FastAPI**, **Spring Boot**, **ASP.NET Core**, **React Native**, and **Flutter**.
 - 🤖 Integrating practical **AI chat / LLM** features and **Web3 / XRPL** blockchain workflows into production apps.
 - ⚡ Outside of coding: football, films, and TV series (always down for a good GoT rewatch).
+
+<hr />
+
+<h2 align="center">💼 Experience 💼</h2>
+
+<div align="center">
+
+| Role | Company | Period | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Full Stack Software Engineer** | **GTN Tech** | Sep 2025 - Present | Enterprise Subscription Service (ECO): **Single-SPA** micro-frontends, **AWS** microservices, **Terraform**, and **GitLab CI/CD** |
+| **Full Stack Software Developer** | **Xoftify** | Mar 2024 - Aug 2025 | End-to-end client web &amp; mobile apps using **Next.js**, **Django**, cloud databases, and **AI chat** integration |
+| **Software Engineer Intern** | **Geveo Australasia** | Jun 2024 - Jan 2025 | Contributed to Web3, AI &amp; metaverse products (**TripQ** &amp; **xSPECTAR**) across **Angular**, **ASP.NET**, **XRPL**, and **Azure** |
+
+</div>
 
 <hr />
 
